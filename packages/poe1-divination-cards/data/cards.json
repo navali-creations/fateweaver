@@ -7,7 +7,7 @@
     "art_src": "A_Chilling_Wind.png",
     "flavour_html": "All things slow under winter's <br>onslaught - even life itself.",
     "is_disabled": false,
-    "weight": 269,
+    "weight": 270,
     "from_boss": false
   },
   {
@@ -18,7 +18,7 @@
     "art_src": "A_Dab_of_Ink.png",
     "flavour_html": "The Poet's blood is the Empire's ink.",
     "is_disabled": false,
-    "weight": 482,
+    "weight": 483,
     "from_boss": false
   },
   {
@@ -73,7 +73,7 @@
     "art_src": "A_Mothers_Parting_Gift.png",
     "flavour_html": "Nature was her domain,<br>Love was her song,<br>Family was her devotion,<br>Knowledge was her gift.",
     "is_disabled": false,
-    "weight": 1039,
+    "weight": 1038,
     "from_boss": false
   },
   {
@@ -84,7 +84,7 @@
     "art_src": "A_Note_in_the_Wind.png",
     "flavour_html": "The artist is long dead,<br>the lyrics are long forgotten,<br>yet the Song of War longs to be sung again",
     "is_disabled": false,
-    "weight": 212,
+    "weight": 211,
     "from_boss": false
   },
   {
@@ -95,7 +95,7 @@
     "art_src": "A_Sea_of_Blue.png",
     "flavour_html": "The harvest ended, the floods began.",
     "is_disabled": false,
-    "weight": 7545,
+    "weight": 7548,
     "from_boss": false
   },
   {
@@ -117,7 +117,7 @@
     "art_src": "Abandoned_Wealth.png",
     "flavour_html": "When the world burned, the greedy burned with it, while the clever left as paupers.",
     "is_disabled": false,
-    "weight": 3441,
+    "weight": 3436,
     "from_boss": false
   },
   {
@@ -128,7 +128,7 @@
     "art_src": "Acclimatisation.png",
     "flavour_html": "The world is ever-changing.<br>Once-lush woods now lost beneath shifting sands,<br>Great cities now drown beneath turbulent waters.<br>Adapt or perish.",
     "is_disabled": false,
-    "weight": 3366,
+    "weight": 3363,
     "from_boss": false
   },
   {
@@ -150,7 +150,7 @@
     "art_src": "Alivias_Grace.png",
     "flavour_html": "Her innocence and grace were enough to tame even the wildest of beasts.",
     "is_disabled": false,
-    "weight": 1802,
+    "weight": 1803,
     "from_boss": false
   },
   {
@@ -161,7 +161,7 @@
     "art_src": "Alluring_Bounty.png",
     "flavour_html": "A treasure worth killing for <br>is a treasure worth dying for.",
     "is_disabled": false,
-    "weight": 1495,
+    "weight": 1496,
     "from_boss": false
   },
   {
@@ -172,7 +172,7 @@
     "art_src": "Alone_in_the_Darkness.png",
     "flavour_html": "\"Sometimes, the most beautiful treasures...are the ones you cannot have.\" <br>- Beryl, Survivor from the Azurite Mines",
     "is_disabled": false,
-    "weight": 7301,
+    "weight": 7302,
     "from_boss": false
   },
   {
@@ -227,7 +227,7 @@
     "art_src": "Arrogance_of_the_Vaal.png",
     "flavour_html": "Discovery can lead to beauty, or it can lead to ruin.",
     "is_disabled": false,
-    "weight": 560,
+    "weight": 559,
     "from_boss": false
   },
   {
@@ -238,7 +238,7 @@
     "art_src": "Assassins_Favour.png",
     "flavour_html": "By the time their eyes meet, <br>the dark deal has long since been made, <br>and his fate long since sealed.",
     "is_disabled": false,
-    "weight": 9850,
+    "weight": 9846,
     "from_boss": false
   },
   {
@@ -260,7 +260,7 @@
     "art_src": "Astral_Protection.png",
     "flavour_html": "For a time, we had something stronger than eldritch evil.<br>We had each other.",
     "is_disabled": false,
-    "weight": 609,
+    "weight": 608,
     "from_boss": false
   },
   {
@@ -271,7 +271,7 @@
     "art_src": "Atziris_Arsenal.png",
     "flavour_html": "In the prison of all sins, will you grasp godhood or sorrow? Only hope lies under the shadows.",
     "is_disabled": false,
-    "weight": 1139,
+    "weight": 1137,
     "from_boss": false
   },
   {
@@ -315,7 +315,7 @@
     "art_src": "Azure_Rage.png",
     "flavour_html": "The mask hides his identity<br>but also makes it hard to read...",
     "is_disabled": false,
-    "weight": 3011,
+    "weight": 3007,
     "from_boss": false
   },
   {
@@ -370,7 +370,7 @@
     "art_src": "Blind_Venture.png",
     "flavour_html": "\"It's risky not knowing where your wares come from. That's why I source my own.\"<br>- Klayver, the Antiquarian",
     "is_disabled": false,
-    "weight": 2178,
+    "weight": 2176,
     "from_boss": false
   },
   {
@@ -381,7 +381,7 @@
     "art_src": "Boon_of_Justice.png",
     "flavour_html": "Some gifts are obligations while others are simply opportunities.",
     "is_disabled": false,
-    "weight": 8061,
+    "weight": 8054,
     "from_boss": false
   },
   {
@@ -403,7 +403,7 @@
     "art_src": "Bound_by_Flame.png",
     "flavour_html": "In battle we burn together<br>or not at all.",
     "is_disabled": false,
-    "weight": 528,
+    "weight": 529,
     "from_boss": false
   },
   {
@@ -414,7 +414,7 @@
     "art_src": "Boundless_Realms.png",
     "flavour_html": "Boundless is the distance between where we start and where we start again.",
     "is_disabled": false,
-    "weight": 5272,
+    "weight": 5268,
     "from_boss": false
   },
   {
@@ -458,7 +458,7 @@
     "art_src": "Brothers_Stash.png",
     "flavour_html": "Even though he found the stash just in time,<br>He would trade it all away and then some to have him back.",
     "is_disabled": false,
-    "weight": 432,
+    "weight": 434,
     "from_boss": false
   },
   {
@@ -502,7 +502,7 @@
     "art_src": "Call_to_the_First_Ones.png",
     "flavour_html": "The Ezomyte, desperate for aid, cried out to the gods.",
     "is_disabled": false,
-    "weight": 1639,
+    "weight": 1637,
     "from_boss": false
   },
   {
@@ -513,7 +513,7 @@
     "art_src": "Cartographers_Delight.png",
     "flavour_html": "A map is similar<br>to a pair of eyes,<br>without one you stumble<br>around, unable to find your way.",
     "is_disabled": false,
-    "weight": 4563,
+    "weight": 4556,
     "from_boss": false
   },
   {
@@ -524,7 +524,7 @@
     "art_src": "Chaotic_Disposition.png",
     "flavour_html": "Life isn't what you make of it, it's already been made for you.",
     "is_disabled": false,
-    "weight": 3758,
+    "weight": 3757,
     "from_boss": false
   },
   {
@@ -546,7 +546,7 @@
     "art_src": "Checkmate.png",
     "flavour_html": "When victory is impossible, each of us plays only to delay the end.",
     "is_disabled": false,
-    "weight": 265,
+    "weight": 266,
     "from_boss": false
   },
   {
@@ -590,7 +590,7 @@
     "art_src": "Coveted_Possession.png",
     "flavour_html": "A taste of power brings a hunger for more.",
     "is_disabled": false,
-    "weight": 7143,
+    "weight": 7137,
     "from_boss": false
   },
   {
@@ -601,7 +601,7 @@
     "art_src": "Cursed_Words.png",
     "flavour_html": "If you look hard enough for hidden meaning, you will find it.",
     "is_disabled": false,
-    "weight": 3256,
+    "weight": 3255,
     "from_boss": false
   },
   {
@@ -634,7 +634,7 @@
     "art_src": "Dark_Temptation.png",
     "flavour_html": "\"Only a fool looks to the occult for power and expects to be spared from its wrath.\" <br>- Voll, Emperor of Purity",
     "is_disabled": false,
-    "weight": 9858,
+    "weight": 9857,
     "from_boss": false
   },
   {
@@ -667,7 +667,7 @@
     "art_src": "Death.png",
     "flavour_html": "The end of the old,<br>the beginning of the new.<br>A unique opportunity for transformation,<br>for those with the power<br>to grasp it.",
     "is_disabled": false,
-    "weight": 1287,
+    "weight": 1286,
     "from_boss": false
   },
   {
@@ -678,7 +678,7 @@
     "art_src": "Deathly_Designs.png",
     "flavour_html": "\"The Karui was correct; there is virtue in honouring my ancestors.\"",
     "is_disabled": false,
-    "weight": 180,
+    "weight": 181,
     "from_boss": false
   },
   {
@@ -700,7 +700,7 @@
     "art_src": "Demigods_Wager.png",
     "flavour_html": "Sometimes you need to make your own luck.",
     "is_disabled": false,
-    "weight": 1592,
+    "weight": 1589,
     "from_boss": false
   },
   {
@@ -733,7 +733,7 @@
     "art_src": "Destined_to_Crumble.png",
     "flavour_html": "\"Let us not forget the most important lesson the Vaal taught us:<br>Nothing is eternal.\"<br>- Siosa Foaga, Imperial Scholar",
     "is_disabled": false,
-    "weight": 46062,
+    "weight": 46067,
     "from_boss": false
   },
   {
@@ -744,7 +744,7 @@
     "art_src": "Diallas_Subjugation.png",
     "flavour_html": "A symbol of beauty and innocence<br>The gems corrupted her mind<br>Malachai corrupted her gems<br>All but a glimmer of<br>greatness lost in madness",
     "is_disabled": false,
-    "weight": 1261,
+    "weight": 1260,
     "from_boss": false
   },
   {
@@ -755,7 +755,7 @@
     "art_src": "Disdain.png",
     "flavour_html": "No man sees all, but you'll see more than some see in a lifetime.",
     "is_disabled": false,
-    "weight": 317,
+    "weight": 318,
     "from_boss": false
   },
   {
@@ -788,7 +788,7 @@
     "art_src": "Divine_Shard.png",
     "flavour_html": "Sin sought to contain Divinity<br>so that no mortal would gain<br>such monstrous power ever again.",
     "is_disabled": false,
-    "weight": 1260,
+    "weight": 1261,
     "from_boss": false
   },
   {
@@ -799,7 +799,7 @@
     "art_src": "Doedres_Madness.png",
     "flavour_html": "\"Hold your tongue before I claim it.\" - Doedre Darktongue",
     "is_disabled": false,
-    "weight": 12914,
+    "weight": 12912,
     "from_boss": false
   },
   {
@@ -843,7 +843,7 @@
     "art_src": "Dying_Anguish.png",
     "flavour_html": "Moribund, he gazed upon the journey taken as blood trickled down his chin. His eye closed on the city ahead that he would never call home.",
     "is_disabled": false,
-    "weight": 2275,
+    "weight": 2277,
     "from_boss": false
   },
   {
@@ -865,7 +865,7 @@
     "art_src": "Earth_Drinker.png",
     "flavour_html": "Taste and grow strong. Drink too much and be buried.",
     "is_disabled": false,
-    "weight": 1479,
+    "weight": 1480,
     "from_boss": false
   },
   {
@@ -898,7 +898,7 @@
     "art_src": "Emperor_of_Purity.png",
     "flavour_html": "True to his title,<br>Voll, newly crowned,<br>had many of the<br>Eternal Empire's signature<br>extravagances destroyed.",
     "is_disabled": false,
-    "weight": 1827,
+    "weight": 1824,
     "from_boss": false
   },
   {
@@ -909,7 +909,7 @@
     "art_src": "Emperors_Luck.png",
     "flavour_html": "The house always wins.",
     "is_disabled": false,
-    "weight": 52007,
+    "weight": 51991,
     "from_boss": false
   },
   {
@@ -964,7 +964,7 @@
     "art_src": "Ever-Changing.png",
     "flavour_html": "The Atlas is our prison, and our only defence. She is our only hope, and our certain doom.",
     "is_disabled": false,
-    "weight": 1224,
+    "weight": 1222,
     "from_boss": false
   },
   {
@@ -1008,7 +1008,7 @@
     "art_src": "Forbidden_Power.png",
     "flavour_html": "Some things should not be used. Some power is too great a risk.",
     "is_disabled": false,
-    "weight": 1997,
+    "weight": 1994,
     "from_boss": false
   },
   {
@@ -1030,7 +1030,7 @@
     "art_src": "From_Bone_to_Ashes.png",
     "flavour_html": "For centuries, they stood vigil in secret over their sleeping goddess, even as contamination oozed out of the decadent Vaal empire.",
     "is_disabled": false,
-    "weight": 171,
+    "weight": 172,
     "from_boss": false
   },
   {
@@ -1052,7 +1052,7 @@
     "art_src": "Gemcutters_Mercy.png",
     "flavour_html": "When you can only have one, which shall it be?<br>Red?<br>Blue?<br>Probably Green.",
     "is_disabled": false,
-    "weight": 95,
+    "weight": 94,
     "from_boss": false
   },
   {
@@ -1063,7 +1063,7 @@
     "art_src": "Gemcutters_Promise.png",
     "flavour_html": "\"I swore to use my position to help the people. What good is power when it just accumulates on the already-powerful?\" - Erasmus, Imperial Gemcutter",
     "is_disabled": false,
-    "weight": 8170,
+    "weight": 8174,
     "from_boss": false
   },
   {
@@ -1085,7 +1085,7 @@
     "art_src": "Gift_of_the_Gemling_Queen.png",
     "flavour_html": "Our Lady Dialla,<br>as a symbol of our progress,<br>shines greater than all the gems.",
     "is_disabled": false,
-    "weight": 1980,
+    "weight": 1977,
     "from_boss": false
   },
   {
@@ -1096,7 +1096,7 @@
     "art_src": "Glimmer_of_Hope.png",
     "flavour_html": "When you dwell in total darkness, even the faintest light may guide you out.",
     "is_disabled": false,
-    "weight": 10298,
+    "weight": 10294,
     "from_boss": false
   },
   {
@@ -1107,7 +1107,7 @@
     "art_src": "Grave_Knowledge.png",
     "flavour_html": "The dead tell me great insights. They've had nothing but time to sit and think.",
     "is_disabled": false,
-    "weight": 2801,
+    "weight": 2803,
     "from_boss": false
   },
   {
@@ -1184,7 +1184,7 @@
     "art_src": "Hope.png",
     "flavour_html": "The others succumbed to madness and depravity, but Lori fought on. Alone in the darkness, she could still see the dull light of hope's distant dawn.",
     "is_disabled": false,
-    "weight": 2112,
+    "weight": 2111,
     "from_boss": false
   },
   {
@@ -1206,7 +1206,7 @@
     "art_src": "Hubris.png",
     "flavour_html": "\"This one? It is NOT for sale. You would sooner pry it from my lifeless hand.\"<br>- Jonfé Darontos, Ringmaker",
     "is_disabled": false,
-    "weight": 5878,
+    "weight": 5877,
     "from_boss": false
   },
   {
@@ -1217,7 +1217,7 @@
     "art_src": "Humility.png",
     "flavour_html": "",
     "is_disabled": false,
-    "weight": 2680,
+    "weight": 2682,
     "from_boss": false
   },
   {
@@ -1228,7 +1228,7 @@
     "art_src": "Hunters_Resolve.png",
     "flavour_html": "Primed, curved and sleek.<br>Decisive and final.<br>For malice and righteousness.<br>There's but one solution.",
     "is_disabled": false,
-    "weight": 9005,
+    "weight": 9002,
     "from_boss": false
   },
   {
@@ -1239,7 +1239,7 @@
     "art_src": "Hunters_Reward.png",
     "flavour_html": "To tame a beast, you first must subdue its heart.",
     "is_disabled": false,
-    "weight": 242,
+    "weight": 241,
     "from_boss": false
   },
   {
@@ -1261,7 +1261,7 @@
     "art_src": "Immortal_Resolve.png",
     "flavour_html": "The threads of fate are the strongest ties.",
     "is_disabled": false,
-    "weight": 719,
+    "weight": 717,
     "from_boss": false
   },
   {
@@ -1283,7 +1283,7 @@
     "art_src": "Imperial_Legacy.png",
     "flavour_html": "A life lost, A legacy born.",
     "is_disabled": false,
-    "weight": 12436,
+    "weight": 12442,
     "from_boss": false
   },
   {
@@ -1294,7 +1294,7 @@
     "art_src": "Jack_in_the_Box.png",
     "flavour_html": "Turn the crank, <br>close your eyes, <br>and pray to the gods <br>for a pleasant surprise.",
     "is_disabled": false,
-    "weight": 4401,
+    "weight": 4400,
     "from_boss": false
   },
   {
@@ -1349,7 +1349,7 @@
     "art_src": "Lantadors_Lost_Love.png",
     "flavour_html": "They fought the storm together as one, <br>Until the longest of days was done. <br>Their love grew stronger<br>with every breath, <br>Until it was broken apart in death.",
     "is_disabled": false,
-    "weight": 17303,
+    "weight": 17313,
     "from_boss": false
   },
   {
@@ -1371,7 +1371,7 @@
     "art_src": "Left_to_Fate.png",
     "flavour_html": "Many strive for greatness,<br>but it is challenge, unforeseen,<br>that forges heroes.",
     "is_disabled": false,
-    "weight": 2946,
+    "weight": 2951,
     "from_boss": false
   },
   {
@@ -1393,7 +1393,7 @@
     "art_src": "Light_and_Truth.png",
     "flavour_html": "Time and change<br>shall naught avail,<br>To dim the Light<br>of Truth's fair grail.",
     "is_disabled": false,
-    "weight": 593,
+    "weight": 592,
     "from_boss": false
   },
   {
@@ -1404,7 +1404,7 @@
     "art_src": "Lingering_Remnants.png",
     "flavour_html": "Never dying, yet not living,<br>Endlessly they wander<br>beneath the harvest moon.",
     "is_disabled": false,
-    "weight": 1040,
+    "weight": 1041,
     "from_boss": false
   },
   {
@@ -1426,7 +1426,7 @@
     "art_src": "Lost_Worlds.png",
     "flavour_html": "\"There are worlds that lie beyond the edge of my page, the edge of my understanding. Worlds of wonder. Worlds of terror.\"<br>Aramil - Cartographer to Emperor Chitus",
     "is_disabled": false,
-    "weight": 8273,
+    "weight": 8267,
     "from_boss": false
   },
   {
@@ -1448,7 +1448,7 @@
     "art_src": "Loyalty.png",
     "flavour_html": "Bound by fate,<br>inseparable by choice.",
     "is_disabled": false,
-    "weight": 33054,
+    "weight": 33063,
     "from_boss": false
   },
   {
@@ -1470,7 +1470,7 @@
     "art_src": "Lucky_Connections.png",
     "flavour_html": "Luck is a fool's game, and I know plenty of rich fools.",
     "is_disabled": false,
-    "weight": 7810,
+    "weight": 7809,
     "from_boss": false
   },
   {
@@ -1503,7 +1503,7 @@
     "art_src": "Lysahs_Respite.png",
     "flavour_html": "So many memories,<br>so much pain in<br>such a small token.<br>Drown it in blood<br>so you can forget.",
     "is_disabled": false,
-    "weight": 2152,
+    "weight": 2149,
     "from_boss": false
   },
   {
@@ -1514,7 +1514,7 @@
     "art_src": "Matryoshka.png",
     "flavour_html": "I cannot contain myself,<br>but I can barely squeak,<br>so many words I'd have for you,<br>if I could only speak!",
     "is_disabled": false,
-    "weight": 659,
+    "weight": 658,
     "from_boss": true
   },
   {
@@ -1536,7 +1536,7 @@
     "art_src": "Merciless_Armament.png",
     "flavour_html": "\"Through thick and thin,<br>blood and bone,<br>a peaceful life<br>is one I can't condone.\"<br>- Tukohama, Father Of War",
     "is_disabled": false,
-    "weight": 204,
+    "weight": 203,
     "from_boss": false
   },
   {
@@ -1547,7 +1547,7 @@
     "art_src": "Might_is_Right.png",
     "flavour_html": "The mind had much to endure before the advent of thaumaturgy.",
     "is_disabled": false,
-    "weight": 2720,
+    "weight": 2717,
     "from_boss": false
   },
   {
@@ -1569,7 +1569,7 @@
     "art_src": "Mitts.png",
     "flavour_html": "Those whose hands are their livelihood know the importance of keeping them safe and warm.",
     "is_disabled": false,
-    "weight": 5896,
+    "weight": 5895,
     "from_boss": false
   },
   {
@@ -1580,7 +1580,7 @@
     "art_src": "Monochrome.png",
     "flavour_html": "\"You cannot portray the world using just one colour. Together, you and I, we will paint our world into perfection.\" <br>- Kyra, renegade thaumaturgist",
     "is_disabled": false,
-    "weight": 469,
+    "weight": 468,
     "from_boss": false
   },
   {
@@ -1591,7 +1591,7 @@
     "art_src": "No_Traces.png",
     "flavour_html": "There is no mistake so great that it cannot be undone.",
     "is_disabled": false,
-    "weight": 1926,
+    "weight": 1928,
     "from_boss": false
   },
   {
@@ -1679,7 +1679,7 @@
     "art_src": "Prejudice.png",
     "flavour_html": "One who is blinded by their past may only see a sliver of the present.",
     "is_disabled": false,
-    "weight": 2100,
+    "weight": 2099,
     "from_boss": false
   },
   {
@@ -1723,7 +1723,7 @@
     "art_src": "Prosperity.png",
     "flavour_html": "Accumulating wealth has its own costs.",
     "is_disabled": false,
-    "weight": 11958,
+    "weight": 11954,
     "from_boss": false
   },
   {
@@ -1745,7 +1745,7 @@
     "art_src": "Rain_Tempter.png",
     "flavour_html": "Be like water, friend.",
     "is_disabled": false,
-    "weight": 12554,
+    "weight": 12545,
     "from_boss": false
   },
   {
@@ -1756,7 +1756,7 @@
     "art_src": "Rats.png",
     "flavour_html": "Whoever said 'more is always better' has obviously never met a rat.",
     "is_disabled": false,
-    "weight": 16038,
+    "weight": 16049,
     "from_boss": false
   },
   {
@@ -1866,7 +1866,7 @@
     "art_src": "Shard_of_Fate.png",
     "flavour_html": "Their whims left unknown,<br>Their life left for others.",
     "is_disabled": false,
-    "weight": 5426,
+    "weight": 5423,
     "from_boss": false
   },
   {
@@ -1888,7 +1888,7 @@
     "art_src": "Societys_Remorse.png",
     "flavour_html": "We live to dream of worlds we aren't in,<br>a false narrative that we use to fill our souls<br>with doubt;<br>The world is already beautiful,<br>there's no need to dream.",
     "is_disabled": false,
-    "weight": 3535,
+    "weight": 3540,
     "from_boss": false
   },
   {
@@ -1899,7 +1899,7 @@
     "art_src": "Something_Dark.png",
     "flavour_html": "Even in darkness you may find a friend.",
     "is_disabled": false,
-    "weight": 522,
+    "weight": 521,
     "from_boss": false
   },
   {
@@ -1921,7 +1921,7 @@
     "art_src": "Struck_by_Lightning.png",
     "flavour_html": "'Lightning never strikes the same place twice'<br>is really just wishful thinking.",
     "is_disabled": false,
-    "weight": 7297,
+    "weight": 7291,
     "from_boss": false
   },
   {
@@ -1987,7 +1987,7 @@
     "art_src": "The_Adventuring_Spirit.png",
     "flavour_html": "Dost thou lead my men to victory, my child?",
     "is_disabled": false,
-    "weight": 9276,
+    "weight": 9271,
     "from_boss": false
   },
   {
@@ -2020,7 +2020,7 @@
     "art_src": "The_Archmages_Right_Hand.png",
     "flavour_html": "\"When grasped in his hand, even an ordinary piece of wood can make the heavens tremble with fear.\"",
     "is_disabled": false,
-    "weight": 2315,
+    "weight": 2312,
     "from_boss": false
   },
   {
@@ -2031,7 +2031,7 @@
     "art_src": "The_Arena_Champion.png",
     "flavour_html": "The fight is the easy part. It's the years of training that'll kill you.",
     "is_disabled": false,
-    "weight": 11779,
+    "weight": 11764,
     "from_boss": false
   },
   {
@@ -2042,7 +2042,7 @@
     "art_src": "The_Army_of_Blood.png",
     "flavour_html": "I gave my mind without a fight, <br>The twelfth hour I lost control. <br>The day is gone but there is light, <br>eyes that glow like red-hot coal.",
     "is_disabled": false,
-    "weight": 9276,
+    "weight": 9282,
     "from_boss": false
   },
   {
@@ -2064,7 +2064,7 @@
     "art_src": "The_Aspirant.png",
     "flavour_html": "Those Exiles that survive Wraeclast<br>dream not of home, but of power.",
     "is_disabled": false,
-    "weight": 16,
+    "weight": 15,
     "from_boss": false
   },
   {
@@ -2086,7 +2086,7 @@
     "art_src": "The_Avenger.png",
     "flavour_html": "Justice comes swift <br>Equal to the crime <br>Revenge is a gift <br>Life for a life <br>Eye for an eye",
     "is_disabled": false,
-    "weight": 159,
+    "weight": 158,
     "from_boss": false
   },
   {
@@ -2108,7 +2108,7 @@
     "art_src": "The_Battle_Born.png",
     "flavour_html": "\"No man can best me, no demon can fell me. For I vanquish all with my axe!\"",
     "is_disabled": false,
-    "weight": 5795,
+    "weight": 5798,
     "from_boss": false
   },
   {
@@ -2119,7 +2119,7 @@
     "art_src": "The_Bear_Woman.png",
     "flavour_html": "For the blessed bear in the cave,<br>A hundred days pass in silence and darkness,<br>until moon begins its fourth passage,<br>the bear sheds her beastly fur,<br>and is reborn, human and whole.",
     "is_disabled": false,
-    "weight": 785,
+    "weight": 787,
     "from_boss": false
   },
   {
@@ -2130,7 +2130,7 @@
     "art_src": "The_Beast.png",
     "flavour_html": "To know the monster, you must become the monster.",
     "is_disabled": false,
-    "weight": 1763,
+    "weight": 1764,
     "from_boss": false
   },
   {
@@ -2141,7 +2141,7 @@
     "art_src": "The_Betrayal.png",
     "flavour_html": "It's sad times we live in when a friendship has a price people are willing to pay.",
     "is_disabled": false,
-    "weight": 2588,
+    "weight": 2589,
     "from_boss": false
   },
   {
@@ -2163,7 +2163,7 @@
     "art_src": "The_Blazing_Fire.png",
     "flavour_html": "Lethal, untouchable, keen, aflame. Just what I was looking for.",
     "is_disabled": false,
-    "weight": 11918,
+    "weight": 11927,
     "from_boss": false
   },
   {
@@ -2196,7 +2196,7 @@
     "art_src": "The_Bones.png",
     "flavour_html": "The flesh is a prison, and we are finally free.",
     "is_disabled": false,
-    "weight": 454,
+    "weight": 453,
     "from_boss": false
   },
   {
@@ -2240,7 +2240,7 @@
     "art_src": "The_Cache.png",
     "flavour_html": "Vintage or crafted, Glittering and shiny<br>Dusty or glittering, huge or tiny<br>Secured within a chest <br>or unearthed from your mining<br>Find jewellery everywhere, <br>no need for divining!<br>So why is it so hard <br>to figure out which one to wear?<br>This one makes me stronger, <br>but does it match my hair?",
     "is_disabled": false,
-    "weight": 6822,
+    "weight": 6820,
     "from_boss": false
   },
   {
@@ -2262,7 +2262,7 @@
     "art_src": "The_Calling.png",
     "flavour_html": "Blood flows not just through veins, but through worlds.",
     "is_disabled": false,
-    "weight": 4110,
+    "weight": 4108,
     "from_boss": false
   },
   {
@@ -2273,7 +2273,7 @@
     "art_src": "The_Carrion_Crow.png",
     "flavour_html": "From death, life. <br>From life, death. <br>The wheel turns, <br>and the corbies wheel overhead.",
     "is_disabled": false,
-    "weight": 23597,
+    "weight": 23595,
     "from_boss": false
   },
   {
@@ -2284,7 +2284,7 @@
     "art_src": "The_Cataclysm.png",
     "flavour_html": "The mighty warriors traded in blows, the nimble archers in arrows, yet it was the brazen thaumaturgists who would bring catastrophe to all.",
     "is_disabled": false,
-    "weight": 2317,
+    "weight": 2318,
     "from_boss": false
   },
   {
@@ -2295,7 +2295,7 @@
     "art_src": "The_Catalyst.png",
     "flavour_html": "Simple actions can lead the world to an early grave.",
     "is_disabled": false,
-    "weight": 25474,
+    "weight": 25464,
     "from_boss": false
   },
   {
@@ -2317,7 +2317,7 @@
     "art_src": "The_Celestial_Justicar.png",
     "flavour_html": "Wrapped in the glory of the heavens, she comes to mete out justice for the fallen.",
     "is_disabled": false,
-    "weight": 735,
+    "weight": 734,
     "from_boss": false
   },
   {
@@ -2339,7 +2339,7 @@
     "art_src": "The_Chains_that_Bind.png",
     "flavour_html": "Scarier than any criminal is an innocent man in chains, for when he breaks free, his revenge will be justified.",
     "is_disabled": false,
-    "weight": 9483,
+    "weight": 9476,
     "from_boss": false
   },
   {
@@ -2361,7 +2361,7 @@
     "art_src": "The_Coming_Storm.png",
     "flavour_html": "No man may hope to turn back the storm. You can only hope you do not attract its ire.",
     "is_disabled": false,
-    "weight": 2367,
+    "weight": 2366,
     "from_boss": false
   },
   {
@@ -2372,7 +2372,7 @@
     "art_src": "The_Conduit.png",
     "flavour_html": "The path to godhood is guided by the hand of sacrifice.",
     "is_disabled": false,
-    "weight": 481,
+    "weight": 480,
     "from_boss": false
   },
   {
@@ -2394,7 +2394,7 @@
     "art_src": "The_Cursed_King.png",
     "flavour_html": "The First Ones<br>may be blasphemy,<br>but they are<br>powerful blasphemy.",
     "is_disabled": false,
-    "weight": 663,
+    "weight": 662,
     "from_boss": false
   },
   {
@@ -2416,7 +2416,7 @@
     "art_src": "The_Dapper_Prodigy.png",
     "flavour_html": "\"Many believe murder is a grisly, grim, and grotesque crime. Then there are those who simply make art of it.\"",
     "is_disabled": false,
-    "weight": 2420,
+    "weight": 2418,
     "from_boss": false
   },
   {
@@ -2438,7 +2438,7 @@
     "art_src": "The_Darkest_Dream.png",
     "flavour_html": "A dream from which you cannot awake is nothing other than a nightmare.",
     "is_disabled": false,
-    "weight": 277,
+    "weight": 278,
     "from_boss": false
   },
   {
@@ -2449,7 +2449,7 @@
     "art_src": "The_Deceiver.png",
     "flavour_html": "Beware the combatant who shows no confidence, yet still enters the ring, for they are surely hiding something.",
     "is_disabled": false,
-    "weight": 1663,
+    "weight": 1662,
     "from_boss": false
   },
   {
@@ -2482,7 +2482,7 @@
     "art_src": "The_Demoness.png",
     "flavour_html": "Wherever she went, death was sure to follow.",
     "is_disabled": false,
-    "weight": 9981,
+    "weight": 9979,
     "from_boss": false
   },
   {
@@ -2515,7 +2515,7 @@
     "art_src": "The_Doppelganger.png",
     "flavour_html": "Upon seeing her face, I am terrified—the moon shows me my own form!",
     "is_disabled": false,
-    "weight": 20299,
+    "weight": 20296,
     "from_boss": false
   },
   {
@@ -2526,7 +2526,7 @@
     "art_src": "The_Dragon.png",
     "flavour_html": "Scaly beast of the skies,<br>watching with his golden eyes.<br>Shadow that blocks out the sun,<br>it's too late for you to run.",
     "is_disabled": false,
-    "weight": 5997,
+    "weight": 5996,
     "from_boss": false
   },
   {
@@ -2559,7 +2559,7 @@
     "art_src": "The_Dreamland.png",
     "flavour_html": "All dreams vanish when the dreamers wake.",
     "is_disabled": false,
-    "weight": 1134,
+    "weight": 1133,
     "from_boss": false
   },
   {
@@ -2570,7 +2570,7 @@
     "art_src": "The_Drunken_Aristocrat.png",
     "flavour_html": "The finer the brew, the harder it is to remember drinking it.",
     "is_disabled": false,
-    "weight": 2289,
+    "weight": 2285,
     "from_boss": false
   },
   {
@@ -2592,7 +2592,7 @@
     "art_src": "The_Easy_Stroll.png",
     "flavour_html": "\"I'm going for a walk. I'll be back soon.\"<br><br> - Blonca's last words",
     "is_disabled": false,
-    "weight": 1571,
+    "weight": 1570,
     "from_boss": false
   },
   {
@@ -2614,7 +2614,7 @@
     "art_src": "The_Encroaching_Darkness.png",
     "flavour_html": "No matter where your dreams take you, Nightmare follows close behind.",
     "is_disabled": false,
-    "weight": 860,
+    "weight": 859,
     "from_boss": false
   },
   {
@@ -2636,7 +2636,7 @@
     "art_src": "The_Endurance.png",
     "flavour_html": "Crimson rubies, drops of vigour,<br>flowing through my veins,<br>flesh like coal, try to crush me,<br>diamond is what remains.",
     "is_disabled": false,
-    "weight": 5381,
+    "weight": 5386,
     "from_boss": false
   },
   {
@@ -2702,7 +2702,7 @@
     "art_src": "The_Ethereal.png",
     "flavour_html": "\"Long ago, people looked to the stars, believing they influenced us. Soon, it will be us who influence the stars.\"<br>- Doryani, Queen's Thaumaturge",
     "is_disabled": false,
-    "weight": 505,
+    "weight": 504,
     "from_boss": false
   },
   {
@@ -2724,7 +2724,7 @@
     "art_src": "The_Explorer.png",
     "flavour_html": "A map is only useful if you know where you stand.",
     "is_disabled": false,
-    "weight": 7961,
+    "weight": 7954,
     "from_boss": false
   },
   {
@@ -2768,7 +2768,7 @@
     "art_src": "The_Feast.png",
     "flavour_html": "Shame what happened to my husband. He had such good taste.",
     "is_disabled": false,
-    "weight": 2030,
+    "weight": 2029,
     "from_boss": false
   },
   {
@@ -2790,7 +2790,7 @@
     "art_src": "The_Finishing_Touch.png",
     "flavour_html": "A little extra flair never hurts.",
     "is_disabled": false,
-    "weight": 451,
+    "weight": 450,
     "from_boss": false
   },
   {
@@ -2812,7 +2812,7 @@
     "art_src": "The_Fletcher.png",
     "flavour_html": "Let these fine arrows pack a punch.",
     "is_disabled": false,
-    "weight": 1911,
+    "weight": 1910,
     "from_boss": false
   },
   {
@@ -2823,7 +2823,7 @@
     "art_src": "The_Floras_Gift.png",
     "flavour_html": "Sturdy and strong,<br>grown from the stream.<br>The Flora that live here,<br>A combatant's dream.",
     "is_disabled": false,
-    "weight": 28060,
+    "weight": 28044,
     "from_boss": false
   },
   {
@@ -2878,7 +2878,7 @@
     "art_src": "The_Forsaken.png",
     "flavour_html": "You gave us life and love, more than you could spare. Now you're gone, and we are stranded, alone, cold and without purpose.",
     "is_disabled": false,
-    "weight": 2087,
+    "weight": 2085,
     "from_boss": false
   },
   {
@@ -2889,7 +2889,7 @@
     "art_src": "The_Fortunate.png",
     "flavour_html": "The fortunate find <br>generosity in the divine.",
     "is_disabled": false,
-    "weight": 1205,
+    "weight": 1206,
     "from_boss": false
   },
   {
@@ -2911,7 +2911,7 @@
     "art_src": "The_Fox.png",
     "flavour_html": "\"Masters of wit, strength and cunning. To survive the harsh winters, you must be like the fox.\"<br>- Ezomyte Proverb",
     "is_disabled": false,
-    "weight": 2172,
+    "weight": 2170,
     "from_boss": false
   },
   {
@@ -2922,7 +2922,7 @@
     "art_src": "The_Fox_in_the_Brambles.png",
     "flavour_html": "Hemmingsworth 6:10 - \"And the fox gazed out from the brambles, unreachable and smirking.\"",
     "is_disabled": false,
-    "weight": 735,
+    "weight": 733,
     "from_boss": false
   },
   {
@@ -2955,7 +2955,7 @@
     "art_src": "The_Gemcutter.png",
     "flavour_html": "In the hands of a master craftsman, a worthless pebble can adorn the crown of a king.",
     "is_disabled": false,
-    "weight": 5227,
+    "weight": 5224,
     "from_boss": false
   },
   {
@@ -2966,7 +2966,7 @@
     "art_src": "The_Gentleman.png",
     "flavour_html": "\"Axes and mauls are so uncivilised. A good clean cut to the neck with a sharp blade, that's the Sarn way!\"",
     "is_disabled": false,
-    "weight": 1182,
+    "weight": 1180,
     "from_boss": false
   },
   {
@@ -2977,7 +2977,7 @@
     "art_src": "The_Gladiator.png",
     "flavour_html": "The thumb turns down<br>and the crowd roars, <br>they want death <br>and the blood is yours.",
     "is_disabled": false,
-    "weight": 6051,
+    "weight": 6050,
     "from_boss": false
   },
   {
@@ -3032,7 +3032,7 @@
     "art_src": "The_Harvester.png",
     "flavour_html": "Taste not of their<br>forbidden fruit.<br>Theirs is a harvest of<br>the darkest kind,<br>twisted, rotten and<br>damned for eternity.",
     "is_disabled": false,
-    "weight": 16194,
+    "weight": 16183,
     "from_boss": false
   },
   {
@@ -3043,7 +3043,7 @@
     "art_src": "The_Hermit.png",
     "flavour_html": "The hermit's only friend is the greenery he can find.",
     "is_disabled": false,
-    "weight": 17583,
+    "weight": 17580,
     "from_boss": false
   },
   {
@@ -3076,7 +3076,7 @@
     "art_src": "The_Hoarder.png",
     "flavour_html": "\"More! I want more!\" - Faendris, the Insatiable",
     "is_disabled": false,
-    "weight": 24631,
+    "weight": 24605,
     "from_boss": false
   },
   {
@@ -3098,7 +3098,7 @@
     "art_src": "The_Hunger.png",
     "flavour_html": "\"How many lives have you consumed?\" <br>\"How many times have you blinked?\"",
     "is_disabled": false,
-    "weight": 474,
+    "weight": 475,
     "from_boss": false
   },
   {
@@ -3120,7 +3120,7 @@
     "art_src": "The_Incantation.png",
     "flavour_html": "When there is no other choice, even the meekest whisper can bring about the greatest storm.",
     "is_disabled": false,
-    "weight": 1222,
+    "weight": 1221,
     "from_boss": false
   },
   {
@@ -3142,7 +3142,7 @@
     "art_src": "The_Inoculated.png",
     "flavour_html": "Chaos spread, wreaking havoc and death. They said none would be spared, and yet here I stand.",
     "is_disabled": false,
-    "weight": 6681,
+    "weight": 6679,
     "from_boss": false
   },
   {
@@ -3164,7 +3164,7 @@
     "art_src": "The_Insatiable.png",
     "flavour_html": "A lust for souls. The urge to kill just to satisfy its thirst. An unbearable burden that would make even the purest heart blacken over time.",
     "is_disabled": false,
-    "weight": 1167,
+    "weight": 1165,
     "from_boss": false
   },
   {
@@ -3197,7 +3197,7 @@
     "art_src": "The_Jewellers_Boon.png",
     "flavour_html": "The jeweller's true talent is the capacity to see a jewel's beauty before they draw it out.",
     "is_disabled": false,
-    "weight": 3820,
+    "weight": 3814,
     "from_boss": false
   },
   {
@@ -3208,7 +3208,7 @@
     "art_src": "The_Journalist.png",
     "flavour_html": "A good spy doesn't forget she's gone undercover.",
     "is_disabled": false,
-    "weight": 11889,
+    "weight": 11887,
     "from_boss": false
   },
   {
@@ -3230,7 +3230,7 @@
     "art_src": "The_Kings_Blade.png",
     "flavour_html": "\"To know for what you fight. To get up again when you've been struck down. To outmanoeuvre someone faster, trick someone smarter, crush someone stronger. That's what it takes to claim the crown.\"<br>- Daresso, the King of Swords",
     "is_disabled": false,
-    "weight": 43739,
+    "weight": 43729,
     "from_boss": false
   },
   {
@@ -3263,7 +3263,7 @@
     "art_src": "The_Last_Laugh.png",
     "flavour_html": "Holding fast when shadows fall,<br>Over ruins, jesters call.<br>Nothing breaks their twisted cheer,<br>Kings of chaos, friends sincere.",
     "is_disabled": false,
-    "weight": 373,
+    "weight": 375,
     "from_boss": false
   },
   {
@@ -3307,7 +3307,7 @@
     "art_src": "The_Lich.png",
     "flavour_html": "When the dead raise and master their own, the land is truly lost.",
     "is_disabled": false,
-    "weight": 4589,
+    "weight": 4590,
     "from_boss": false
   },
   {
@@ -3329,7 +3329,7 @@
     "art_src": "The_Lion.png",
     "flavour_html": "The Eternals lauded his valour. The Karui relished his defeat. Yet the final thoughts of Marceus Lioneye were naught but lament for his pride.",
     "is_disabled": false,
-    "weight": 3966,
+    "weight": 3961,
     "from_boss": false
   },
   {
@@ -3362,7 +3362,7 @@
     "art_src": "The_Lord_in_Black.png",
     "flavour_html": "Thy knee shall bend<br>in shifting dark,<br>thy blade shall serve his vigil.<br>Thy oath shall bind thee<br>to his mark,<br>thy flesh shall bear his sigil.",
     "is_disabled": false,
-    "weight": 980,
+    "weight": 979,
     "from_boss": false
   },
   {
@@ -3384,7 +3384,7 @@
     "art_src": "The_Lover.png",
     "flavour_html": "\"I wanted to give you three things. I've given you my eternal love. I've sung to you my most beautiful song. I'd have given you the moon last, but it couldn't be found. I hope you'll accept this instead.\"",
     "is_disabled": false,
-    "weight": 63903,
+    "weight": 63876,
     "from_boss": false
   },
   {
@@ -3395,7 +3395,7 @@
     "art_src": "The_Lunaris_Priestess.png",
     "flavour_html": "Embrace the Light,<br>Await the Morrow,<br>No more Spite,<br>And no more Sorrow.",
     "is_disabled": false,
-    "weight": 7734,
+    "weight": 7729,
     "from_boss": false
   },
   {
@@ -3417,7 +3417,7 @@
     "art_src": "The_Magma_Crab.png",
     "flavour_html": "Drink deeply of living rock and be as stone, with blood afire.",
     "is_disabled": false,
-    "weight": 402,
+    "weight": 401,
     "from_boss": false
   },
   {
@@ -3428,7 +3428,7 @@
     "art_src": "The_Master_Artisan.png",
     "flavour_html": "Perfection is the standard, excellence will be handled on a case by case basis.",
     "is_disabled": false,
-    "weight": 3214,
+    "weight": 3213,
     "from_boss": false
   },
   {
@@ -3461,7 +3461,7 @@
     "art_src": "The_Messenger.png",
     "flavour_html": "",
     "is_disabled": false,
-    "weight": 662,
+    "weight": 663,
     "from_boss": true
   },
   {
@@ -3472,7 +3472,7 @@
     "art_src": "The_Metalsmiths_Gift.png",
     "flavour_html": "A month's work, a year's wages, a foolish shortcut through a Rhoa's nest, and a grieving bride-to-be, who never received her betrothed's great gift.",
     "is_disabled": false,
-    "weight": 34846,
+    "weight": 34850,
     "from_boss": false
   },
   {
@@ -3505,7 +3505,7 @@
     "art_src": "The_Mountain.png",
     "flavour_html": "Charmed by beautiful stones <br>Consumed with the <br>pursuit of perfection <br>Ever deeper into the waiting dark",
     "is_disabled": false,
-    "weight": 5129,
+    "weight": 5127,
     "from_boss": false
   },
   {
@@ -3516,7 +3516,7 @@
     "art_src": "The_Nurse.png",
     "flavour_html": "We tried to tell him to get his head checked.",
     "is_disabled": false,
-    "weight": 102,
+    "weight": 103,
     "from_boss": false
   },
   {
@@ -3538,7 +3538,7 @@
     "art_src": "The_Offering.png",
     "flavour_html": "Eternal beauty has a cost, one which Shavronne was happy to pay with the lives of others.",
     "is_disabled": false,
-    "weight": 384,
+    "weight": 383,
     "from_boss": false
   },
   {
@@ -3549,7 +3549,7 @@
     "art_src": "The_Offspring.png",
     "flavour_html": "The swarm began with just a couple of children. Now, it is her entire existence.",
     "is_disabled": false,
-    "weight": 248,
+    "weight": 247,
     "from_boss": false
   },
   {
@@ -3582,7 +3582,7 @@
     "art_src": "The_One_With_All.png",
     "flavour_html": "Embrace death to honour the lost,<br>no fear in life no matter the cost. <br>With one of all we are, <br>and all of one we trust, <br>throughout past, present and future... be just.",
     "is_disabled": false,
-    "weight": 2384,
+    "weight": 2381,
     "from_boss": false
   },
   {
@@ -3593,7 +3593,7 @@
     "art_src": "The_Opulent.png",
     "flavour_html": "Wealth can, in fact, buy happiness.",
     "is_disabled": false,
-    "weight": 11643,
+    "weight": 11648,
     "from_boss": false
   },
   {
@@ -3604,7 +3604,7 @@
     "art_src": "The_Pack_Leader.png",
     "flavour_html": "Become the leader you were born to be.",
     "is_disabled": false,
-    "weight": 1784,
+    "weight": 1782,
     "from_boss": false
   },
   {
@@ -3648,7 +3648,7 @@
     "art_src": "The_Poet.png",
     "flavour_html": "God had forsaken the land <br>And Victario wept.<br>Corruption consumed the land <br>And Victario's tears turned to blood.",
     "is_disabled": false,
-    "weight": 1819,
+    "weight": 1818,
     "from_boss": false
   },
   {
@@ -3670,7 +3670,7 @@
     "art_src": "The_Porcupine.png",
     "flavour_html": "The first quill separates the quick learners from the dead.",
     "is_disabled": false,
-    "weight": 3695,
+    "weight": 3692,
     "from_boss": false
   },
   {
@@ -3736,7 +3736,7 @@
     "art_src": "The_Prince_of_Darkness.png",
     "flavour_html": "Fear a man who is willing to sacrifice anything for power.",
     "is_disabled": false,
-    "weight": 194,
+    "weight": 193,
     "from_boss": false
   },
   {
@@ -3780,7 +3780,7 @@
     "art_src": "The_Rabid_Rhoa.png",
     "flavour_html": "\"Experiment 22A: Rhoas, when deprived of water, secrete a most delightfully potent toxin.\"<br>- Maligaro",
     "is_disabled": false,
-    "weight": 5015,
+    "weight": 5012,
     "from_boss": false
   },
   {
@@ -3791,7 +3791,7 @@
     "art_src": "The_Realm.png",
     "flavour_html": "If you wish to rush into strange places, be prepared to face strange things.",
     "is_disabled": false,
-    "weight": 854,
+    "weight": 853,
     "from_boss": false
   },
   {
@@ -3802,7 +3802,7 @@
     "art_src": "The_Return_of_the_Rat.png",
     "flavour_html": "And he shall be heralded by the screams of the damned.",
     "is_disabled": false,
-    "weight": 945,
+    "weight": 946,
     "from_boss": false
   },
   {
@@ -3813,7 +3813,7 @@
     "art_src": "The_Risk.png",
     "flavour_html": "\"There is no right or wrong choice, no best or worst. There are only choices and their consequences.\"",
     "is_disabled": false,
-    "weight": 4770,
+    "weight": 4774,
     "from_boss": false
   },
   {
@@ -3824,7 +3824,7 @@
     "art_src": "The_Rite_of_Elements.png",
     "flavour_html": "A mind as quick as lightning, <br>fists as hard as stone, <br>a heart that burns with fury, <br>and eyes that chill to the bone.",
     "is_disabled": false,
-    "weight": 2121,
+    "weight": 2120,
     "from_boss": false
   },
   {
@@ -3846,7 +3846,7 @@
     "art_src": "The_Rusted_Bard.png",
     "flavour_html": "Fourfold the refrain, fortissimo cheer.<br>One hundred rent twain, naught left for a bier.<br>The song rattles on, though hollow a bit.<br>See the hope is gone, no prize shall ye get.",
     "is_disabled": false,
-    "weight": 137,
+    "weight": 136,
     "from_boss": false
   },
   {
@@ -3857,7 +3857,7 @@
     "art_src": "The_Ruthless_Ceinture.png",
     "flavour_html": "In combat, a warrior must first be resourceful,<br>and second, decisive.",
     "is_disabled": false,
-    "weight": 2705,
+    "weight": 2703,
     "from_boss": false
   },
   {
@@ -3879,7 +3879,7 @@
     "art_src": "The_Saints_Treasure.png",
     "flavour_html": "Publicly, he lived a pious and chaste life of poverty. Privately, tithes and tributes made him and his lascivious company very comfortable indeed.",
     "is_disabled": false,
-    "weight": 10720,
+    "weight": 10713,
     "from_boss": false
   },
   {
@@ -3901,7 +3901,7 @@
     "art_src": "The_Scarred_Meadow.png",
     "flavour_html": "The earth offers nourishment, growth and healing. Unless, of course, the sky has other plans.",
     "is_disabled": false,
-    "weight": 18100,
+    "weight": 18083,
     "from_boss": false
   },
   {
@@ -3912,7 +3912,7 @@
     "art_src": "The_Scavenger.png",
     "flavour_html": "Take small pieces of things and then assemble them together",
     "is_disabled": false,
-    "weight": 2312,
+    "weight": 2315,
     "from_boss": false
   },
   {
@@ -3923,7 +3923,7 @@
     "art_src": "The_Scholar.png",
     "flavour_html": "It is with the smallest of words that we find the largest of truths.",
     "is_disabled": false,
-    "weight": 47017,
+    "weight": 47007,
     "from_boss": false
   },
   {
@@ -4011,7 +4011,7 @@
     "art_src": "The_Sigil.png",
     "flavour_html": "Three men travel<br>through the gate;<br>they carry a protective ward.<br>A faction conspires<br>against their fate,<br>but magic unravels the sword.",
     "is_disabled": false,
-    "weight": 7633,
+    "weight": 7640,
     "from_boss": false
   },
   {
@@ -4022,7 +4022,7 @@
     "art_src": "The_Siren.png",
     "flavour_html": "At the beck and call<br>of The Siren's hand,<br>winter ravages<br>the trembling land,<br>and the weight of ice that binds<br>will break the strongest of minds.",
     "is_disabled": false,
-    "weight": 573,
+    "weight": 572,
     "from_boss": false
   },
   {
@@ -4088,7 +4088,7 @@
     "art_src": "The_Standoff.png",
     "flavour_html": "Sometimes your greatest enemy is the only one keeping you breathing.",
     "is_disabled": false,
-    "weight": 6231,
+    "weight": 6226,
     "from_boss": false
   },
   {
@@ -4099,7 +4099,7 @@
     "art_src": "The_Stormcaller.png",
     "flavour_html": "If you beckon the<br>Lord of Lightning,<br>do not be surprised<br>when you are struck.",
     "is_disabled": false,
-    "weight": 6144,
+    "weight": 6158,
     "from_boss": false
   },
   {
@@ -4132,7 +4132,7 @@
     "art_src": "The_Sun.png",
     "flavour_html": "Each night, the light dies, and each morning she is born anew, embracing the land in her golden wings.",
     "is_disabled": false,
-    "weight": 10857,
+    "weight": 10854,
     "from_boss": false
   },
   {
@@ -4143,7 +4143,7 @@
     "art_src": "The_Surgeon.png",
     "flavour_html": "\"He might be lacking in vision, but his virtuosity is undeniable.\"<br>- Malachai, on Maligaro",
     "is_disabled": false,
-    "weight": 5073,
+    "weight": 5071,
     "from_boss": false
   },
   {
@@ -4165,7 +4165,7 @@
     "art_src": "The_Survivalist.png",
     "flavour_html": "A lucky number <br>For us all <br>To help us through <br>The perils told.",
     "is_disabled": false,
-    "weight": 7583,
+    "weight": 7586,
     "from_boss": false
   },
   {
@@ -4176,7 +4176,7 @@
     "art_src": "The_Sword_Kings_Salute.png",
     "flavour_html": "Many were slain by the sword king <br>Their blood decorating his ring <br>Those who retreated were slaughtered <br>Those who fought bravely were honoured",
     "is_disabled": false,
-    "weight": 14120,
+    "weight": 14118,
     "from_boss": false
   },
   {
@@ -4187,7 +4187,7 @@
     "art_src": "The_Thaumaturgist.png",
     "flavour_html": "\"Mastery of thaumaturgy is like any other pursuit; it requires dedication and sacrifice. Sometimes several sacrifices.\"<br>- Shavronne of Umbra",
     "is_disabled": false,
-    "weight": 113,
+    "weight": 112,
     "from_boss": false
   },
   {
@@ -4220,7 +4220,7 @@
     "art_src": "The_Tireless_Extractor.png",
     "flavour_html": "\"I am not alone in this. I have God by my side! And... you help sometimes, I suppose.\"<br>- Sister Cassia",
     "is_disabled": false,
-    "weight": 9732,
+    "weight": 9737,
     "from_boss": false
   },
   {
@@ -4231,7 +4231,7 @@
     "art_src": "The_Tower.png",
     "flavour_html": "A tower built of the strongest stone is not eternal; a towering intellect is not enlightened.",
     "is_disabled": false,
-    "weight": 6776,
+    "weight": 6774,
     "from_boss": false
   },
   {
@@ -4242,7 +4242,7 @@
     "art_src": "The_Traitor.png",
     "flavour_html": "Sometimes an apprentice becomes a master through countless hours of hard work and practice.<br>Sometimes it happens by force.",
     "is_disabled": false,
-    "weight": 1157,
+    "weight": 1156,
     "from_boss": false
   },
   {
@@ -4264,7 +4264,7 @@
     "art_src": "The_Trial.png",
     "flavour_html": "You cannot journey to new lands until you have the courage to leave the safety of home.",
     "is_disabled": false,
-    "weight": 6209,
+    "weight": 6204,
     "from_boss": false
   },
   {
@@ -4286,7 +4286,7 @@
     "art_src": "The_Twilight_Moon.png",
     "flavour_html": "The day is dying, the night is born, the air grows cool, the sky is torn.",
     "is_disabled": false,
-    "weight": 377,
+    "weight": 378,
     "from_boss": false
   },
   {
@@ -4297,7 +4297,7 @@
     "art_src": "The_Twins.png",
     "flavour_html": "Two sides of a coin;<br>Heads for a friend,<br>tails a foe;<br>Gemini toss up",
     "is_disabled": false,
-    "weight": 5032,
+    "weight": 5029,
     "from_boss": false
   },
   {
@@ -4319,7 +4319,7 @@
     "art_src": "The_Undaunted.png",
     "flavour_html": "\"Fate was always my nemesis... <br>But it didn't stop me then, and it won't stop me now.\"<br>- Kjetilbrann, The Undaunted",
     "is_disabled": false,
-    "weight": 879,
+    "weight": 878,
     "from_boss": false
   },
   {
@@ -4352,7 +4352,7 @@
     "art_src": "The_Union.png",
     "flavour_html": "On the 21st of Eterni, <br>two become one, <br>their light outshines <br>the setting sun.",
     "is_disabled": false,
-    "weight": 1318,
+    "weight": 1317,
     "from_boss": false
   },
   {
@@ -4385,7 +4385,7 @@
     "art_src": "The_Visionary.png",
     "flavour_html": "Lioneye looked to the heights of glorious victory. And thus he missed the defeat right under his nose.",
     "is_disabled": false,
-    "weight": 9079,
+    "weight": 9084,
     "from_boss": false
   },
   {
@@ -4418,7 +4418,7 @@
     "art_src": "The_Warlord.png",
     "flavour_html": "To cure the Goddess,<br>and break the chains of corruption,<br>you must shatter the world.",
     "is_disabled": false,
-    "weight": 596,
+    "weight": 597,
     "from_boss": false
   },
   {
@@ -4429,7 +4429,7 @@
     "art_src": "The_Watcher.png",
     "flavour_html": "Strange eyes on top of spines <br>Gaze beyond the veil of time <br>Deep down below the mines <br>A dream of crimson and of grime",
     "is_disabled": false,
-    "weight": 3361,
+    "weight": 3357,
     "from_boss": false
   },
   {
@@ -4440,7 +4440,7 @@
     "art_src": "The_Web.png",
     "flavour_html": "A weapon, a shelter, a prison.<br>The web's purpose changes<br>with the spider's needs.<br>A lesson we should<br>take to heart.",
     "is_disabled": false,
-    "weight": 7641,
+    "weight": 7636,
     "from_boss": false
   },
   {
@@ -4473,7 +4473,7 @@
     "art_src": "The_Whiteout.png",
     "flavour_html": "They thought winter had come early,<br>that snow blanketed the land,<br>but in truth, all their chickens<br>had come home to roost.",
     "is_disabled": false,
-    "weight": 424,
+    "weight": 423,
     "from_boss": false
   },
   {
@@ -4484,7 +4484,7 @@
     "art_src": "The_Wilted_Rose.png",
     "flavour_html": "Though the path to divinity is fraught with peril, hope may bloom from within.",
     "is_disabled": false,
-    "weight": 2363,
+    "weight": 2361,
     "from_boss": false
   },
   {
@@ -4495,7 +4495,7 @@
     "art_src": "The_Wind.png",
     "flavour_html": "Weaving through the cracks, searching for weaknesses, silent, indiscriminate, leaving sorrow in its wake.",
     "is_disabled": false,
-    "weight": 360,
+    "weight": 359,
     "from_boss": false
   },
   {
@@ -4506,7 +4506,7 @@
     "art_src": "The_Witch.png",
     "flavour_html": "A wanderer in the wild strives <br>Against countless foes he survives <br>A fool pursues a quest contrived <br>By the gift of the witch, alive.",
     "is_disabled": false,
-    "weight": 15702,
+    "weight": 15706,
     "from_boss": false
   },
   {
@@ -4517,7 +4517,7 @@
     "art_src": "The_Wolf.png",
     "flavour_html": "The largest beasts cannot be overpowered. The Greatwolf teaches us to use guile, not strength, to probe for the soft flesh and strike deep.",
     "is_disabled": false,
-    "weight": 4719,
+    "weight": 4713,
     "from_boss": false
   },
   {
@@ -4528,7 +4528,7 @@
     "art_src": "The_Wolfs_Legacy.png",
     "flavour_html": "The howls and cackling could not mask the sadness.",
     "is_disabled": false,
-    "weight": 303,
+    "weight": 302,
     "from_boss": false
   },
   {
@@ -4539,7 +4539,7 @@
     "art_src": "The_Wolfs_Shadow.png",
     "flavour_html": "\"If I fall, we will fall together with my fangs in your throat.\"",
     "is_disabled": false,
-    "weight": 4516,
+    "weight": 4510,
     "from_boss": false
   },
   {
@@ -4583,7 +4583,7 @@
     "art_src": "The_Wrath.png",
     "flavour_html": "\"Daughter of catastrophe, mother of pain. Amongst the filth of Wraeclast, she wanders, and her wrath follows.\" - Quintoon the Returned",
     "is_disabled": false,
-    "weight": 8217,
+    "weight": 8210,
     "from_boss": false
   },
   {
@@ -4594,7 +4594,7 @@
     "art_src": "The_Wretched.png",
     "flavour_html": "Necromancers, believe me, are more terrifying than their thralls.",
     "is_disabled": false,
-    "weight": 4308,
+    "weight": 4307,
     "from_boss": false
   },
   {
@@ -4605,7 +4605,7 @@
     "art_src": "Thirst_for_Knowledge.png",
     "flavour_html": "A ravenous mind can readily take in ideas from any source. <br>Fortunately for the scholars, he has already learned about sustainability.",
     "is_disabled": false,
-    "weight": 7836,
+    "weight": 7834,
     "from_boss": false
   },
   {
@@ -4616,7 +4616,7 @@
     "art_src": "Three_Faces_in_the_Dark.png",
     "flavour_html": "For every threat you spy in the shadows, there are two others you don't.",
     "is_disabled": false,
-    "weight": 23852,
+    "weight": 23861,
     "from_boss": false
   },
   {
@@ -4627,7 +4627,7 @@
     "art_src": "Three_Voices.png",
     "flavour_html": "The village elders had a curious rule: If you hear three voices scream for aid, flee as fast as you can.",
     "is_disabled": false,
-    "weight": 11951,
+    "weight": 11945,
     "from_boss": false
   },
   {
@@ -4638,7 +4638,7 @@
     "art_src": "Thunderous_Skies.png",
     "flavour_html": "Many that have wielded the power of lightning have said that death by electrocution looks like the victim is more alive than ever before.",
     "is_disabled": false,
-    "weight": 10287,
+    "weight": 10281,
     "from_boss": false
   },
   {
@@ -4649,7 +4649,7 @@
     "art_src": "Time-Lost_Relic.png",
     "flavour_html": "Time cannot wash away that which cannot be forgotten.",
     "is_disabled": false,
-    "weight": 6356,
+    "weight": 6353,
     "from_boss": false
   },
   {
@@ -4660,7 +4660,7 @@
     "art_src": "Toxic_Tidings.png",
     "flavour_html": "A beast even Einhar<br>will not hunt.",
     "is_disabled": false,
-    "weight": 164,
+    "weight": 165,
     "from_boss": false
   },
   {
@@ -4693,7 +4693,7 @@
     "art_src": "Triskaidekaphobia.png",
     "flavour_html": "The Mists of Madness prey on those who harbour the deepest of fears.",
     "is_disabled": false,
-    "weight": 1131,
+    "weight": 1133,
     "from_boss": false
   },
   {
@@ -4704,7 +4704,7 @@
     "art_src": "Turn_the_Other_Cheek.png",
     "flavour_html": "\"Only after one forsakes rage, can true power be found.\"<br>- Sekhema Asenath",
     "is_disabled": false,
-    "weight": 514,
+    "weight": 513,
     "from_boss": false
   },
   {
@@ -4715,7 +4715,7 @@
     "art_src": "Unchained.png",
     "flavour_html": "Mold the world with your bare hands. Be careful, for what is your doing might become your undoing.",
     "is_disabled": false,
-    "weight": 408,
+    "weight": 407,
     "from_boss": false
   },
   {
@@ -4748,7 +4748,7 @@
     "art_src": "Vanity.png",
     "flavour_html": "",
     "is_disabled": false,
-    "weight": 704,
+    "weight": 703,
     "from_boss": false
   },
   {
@@ -4770,7 +4770,7 @@
     "art_src": "Vinias_Token.png",
     "flavour_html": "You can change your name, but you cannot change your history.",
     "is_disabled": false,
-    "weight": 4630,
+    "weight": 4629,
     "from_boss": false
   },
   {
@@ -4792,7 +4792,7 @@
     "art_src": "Volatile_Power.png",
     "flavour_html": "Unlimited power is apt to corrupt the minds of those who possess it.",
     "is_disabled": false,
-    "weight": 6101,
+    "weight": 6102,
     "from_boss": false
   },
   {
@@ -4814,7 +4814,7 @@
     "art_src": "When_Currents_Blaze.png",
     "flavour_html": "In their fiery union,<br>the storm left the rivers<br>forever changed.",
     "is_disabled": false,
-    "weight": 146,
+    "weight": 147,
     "from_boss": false
   },
   {
